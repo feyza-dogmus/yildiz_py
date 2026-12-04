@@ -22,3 +22,4 @@ Terminal 2:
 1. (3.0, 3.0) noktasına gider, yönü 0° yapar
 2. /clear servisini çağırır
 3. 5 kez `kenar` (varsayılan 4.0) ileri gidip 144° sola döner
+
